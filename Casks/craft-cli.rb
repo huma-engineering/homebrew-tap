@@ -8,25 +8,25 @@ cask "craft-cli" do
     end
   end
 
-  version "0.10.0"
+  version "0.11.0"
 
   on_macos do
     on_arm do
-      sha256 "791ea616bc7b1af223aad2a79b0866fbffc8ba1879bb69470e9450c5749aefb3"
+      sha256 "2ddec079bbe55109d3541ebe0a720384916dabe957f8c98d924e0798f17e8930"
       url "https://github.com/huma-engineering/homebrew-tap/releases/download/v#{version}/craft-cli_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "a5a0569ef6abe5a672aad1d1dd47e3bfd8720968018a6a59336c22e58c7764de"
+      sha256 "fd92c4ece0bd12aba0f66e77553c5ea15a06c6dfcb802742a086a0c91c360614"
       url "https://github.com/huma-engineering/homebrew-tap/releases/download/v#{version}/craft-cli_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "d7a8f5bf6dbc00fd9108dc46ef98824969600d4d5b4e93d994ce7c35e60d1ace"
+      sha256 "88f01eb337e44ec73804ce99ee064327260f6e094b0ba463bb08bee51c996c3a"
       url "https://github.com/huma-engineering/homebrew-tap/releases/download/v#{version}/craft-cli_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "2f6b34d285b227567e0a3002b010df4b0b71523e5911391c914904711650bdfb"
+      sha256 "7827e97b5c7031def99b94b9c9d2f1a3cce7023baba72f5a28ef1c1a5fdc9904"
       url "https://github.com/huma-engineering/homebrew-tap/releases/download/v#{version}/craft-cli_#{version}_linux_amd64.tar.gz"
     end
   end
@@ -44,5 +44,5 @@ cask "craft-cli" do
   zsh_completion "completions/_craft-cli"
   fish_completion "completions/craft-cli.fish"
 
-  # No zap stanza required
+  zap :not_required
 end
